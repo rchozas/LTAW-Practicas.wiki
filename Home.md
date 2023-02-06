@@ -1,4 +1,4 @@
-Welcome to the LTAW-Practicas wiki!
+![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Logo-urjc.png)Welcome to the LTAW-Practicas wiki!
 
 Esto es un ejemplo de texto...
 
@@ -12,4 +12,5 @@ Esto es texto normal... *pero esto está en cursiva*
 
 # Encabezado nivel 1
 
+![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Logo-urjc.png)
 ![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Logo-urjc.png)
