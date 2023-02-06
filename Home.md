@@ -30,9 +30,6 @@
 |  Acer |   Intel® Core™ i5-3340 CPU @ 3.10GHz × 4   |  8 GB   |   Ubuntu 22.04.1 LTS  |   64 bits  | 
 |  HP |   Intel® Core™ i5-1035G1 CPU @ 1.19GHz    |  16 GB   |   Windows 10 Pro  |   64 bits  |  
 
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 
 ## ENLACES
 
