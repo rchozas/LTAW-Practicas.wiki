@@ -1,7 +1,7 @@
 Por hacer:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-
+![](https://github.com/rchozas/LTAW-Practicas/blob/main/P0/wiki/foto%201.jpg)
 ## **ÍNDICE**
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 
