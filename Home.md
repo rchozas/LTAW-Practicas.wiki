@@ -4,7 +4,7 @@
 * #### Especificaciones técnicas del equipo
 * #### Enlaces
 * #### Licencia
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
+
 
 
 ## **CURRICULUM VITAE**
@@ -23,7 +23,7 @@
 * **_OTROS DATOS DE INTERÉS_**
   * Carnet de conducir: A, B
   * Vehículo propio
-## EQUIPO 
+## ESPECIFICACIONES TÉCNICAS DEL EQUIPO 
 |     Fabricante    | Procesador | Memoria RAm | Sistema Operativo| Tipo SO|
 |---------|-------|------|------|------|
 |  Acer |   Intel® Core™ i5-3340 CPU @ 3.10GHz × 4   |  8 GB   |   Ubuntu 22.04.1 LTS  |   64 bits  | 
