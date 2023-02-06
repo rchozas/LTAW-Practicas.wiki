@@ -21,12 +21,11 @@ Por hacer:
 
 * [Universidad Rey Juan Carlos](https://www.urjc.es) 
 * [Wiki LTAW](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
+
 ## LICENCIA
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
 
 
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 
 
