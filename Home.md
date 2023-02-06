@@ -35,7 +35,7 @@
 * [Universidad Rey Juan Carlos](https://www.urjc.es) 
 * ETSIT [ISAM](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 * [Wiki LTAW](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
-* [Raquel Chozas González]()
+* [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas.git)
 
 ## LICENCIA
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
