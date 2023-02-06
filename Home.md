@@ -18,6 +18,8 @@ Por hacer:
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 
 ## ENLACES
+
+* [Universidad Rey Juan Carlos](https://www.urjc.es) 
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 ## LICENCIA
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
