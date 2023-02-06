@@ -28,5 +28,3 @@ Esto es texto normal... *pero esto está en cursiva*
 
 ![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Logo-urjc.png)
 ![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Logo-urjc.png)
-
-![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Ejercicio2-img1.gif)
