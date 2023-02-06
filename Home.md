@@ -14,6 +14,8 @@ Por hacer:
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 ## LICENCIA
+
+
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 
