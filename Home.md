@@ -11,3 +11,5 @@ Esto es texto normal... *pero esto está en cursiva*
 **NEGRITA**
 
 # Encabezado nivel 1
+
+![](https://github.com/rchozas/LTAW-Practicas/raw/main/P0/wiki/Logo-urjc.png)
