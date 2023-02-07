@@ -24,7 +24,7 @@
   * Carnet de conducir: A, B
   * Vehículo propio
 ## ESPECIFICACIONES TÉCNICAS DEL EQUIPO 
-|     Fabricante    | Procesador | Memoria RAm | Sistema Operativo| Tipo SO|
+|     Fabricante    | Procesador | Memoria RAM | Sistema Operativo| Tipo SO|
 |---------|-------|------|------|------|
 |  Acer |   Intel® Core™ i5-3340 CPU @ 3.10GHz × 4   |  8 GB   |   Ubuntu 22.04.1 LTS  |   64 bits  | 
 |  HP |   Intel® Core™ i5-1035G1 CPU @ 1.19GHz    |  16 GB   |   Windows 10 Pro  |   64 bits  |  
