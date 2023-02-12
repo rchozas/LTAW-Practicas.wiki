@@ -1,13 +1,14 @@
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P0/wiki/foto%201.jpg)
 ## **ÍNDICE**
-* #### Curriculum Vitae
-* #### Especificaciones técnicas del equipo
-* #### Enlaces
-* #### Licencia
+
+* #### [Curriculum Vitae](#CURRICULUM)
+* #### [Especificaciones técnicas del equipo](#ESPECIFICACIONES)
+* #### [Enlaces](#ENLACES)
+* #### [Licencia](#LICENCIA)
 
 
 
-## **CURRICULUM VITAE**
+## CURRICULUM 
 * **_DATOS PERSONALES_**
 
   * **Nombre:** Raquel Chozas González
@@ -23,7 +24,7 @@
 * **_OTROS DATOS DE INTERÉS_**
   * Carnet de conducir: A, B
   * Vehículo propio
-## ESPECIFICACIONES TÉCNICAS DEL EQUIPO 
+## ESPECIFICACIONES 
 |     Fabricante    | Procesador | Memoria RAM | Sistema Operativo| Tipo SO|
 |---------|-------|------|------|------|
 |  Acer |   Intel® Core™ i5-3340 CPU @ 3.10GHz × 4   |  8 GB   |   Ubuntu 22.04.1 LTS  |   64 bits  | 
