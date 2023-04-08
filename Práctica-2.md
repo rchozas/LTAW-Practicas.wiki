@@ -1,0 +1,1 @@
+![](https://github.com/rchozas/LTAW-Practicas/blob/main/P2/wiki/portada.JPG)
