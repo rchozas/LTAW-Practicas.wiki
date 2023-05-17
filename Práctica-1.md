@@ -10,10 +10,13 @@ El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre tienda.js.
 ### Navegador
 La tienda estará hecha con páginas estáticas, en HTML y css. 
 - Tiene una página principal llamada **_tienda.html_** con su propio archivo de estilo en css denominado _**tienda.css**_.
-- La tienda está formada por 3 productos diferentes:
+- La tienda está formada por 3 productos diferentes: 
+    - Producto 1 con su propio fichero html _producto1.html_ y css de estilo _productos.css_ 
+    - Producto 2 con su propio fichero html _producto2.html_ y css de estilo _productos.css_
+    - Producto 3 con su propio fichero html _producto3.html_ y css de estilo _productos.css_
+
+  (Desde la página de cada producto hay un acceso a la página principal tienda.html)
   
-  
-Deberá haber al menos una página principal donde se muestren al menos 3 productos diferentes, cada uno con su imagen y un enlace a una página propia. Desde la página de cada artículo se debe poder volver a la principal
 
 # **Manual de Usuario**
 # Autor
