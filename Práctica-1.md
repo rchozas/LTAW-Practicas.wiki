@@ -37,7 +37,7 @@ Para poder visualizar la tienda debes seguir los siguientes pasos:
             sudo apt-get install -y nodejs
             ~~~
     Una vez instalado comprobar que funciona correctamente.      
-2. Descargate la carpeta P1 que encontrarás en mi repositorio.
+2. Descargate la carpeta [P1](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
 
