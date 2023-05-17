@@ -19,7 +19,7 @@ La tienda estará hecha con páginas estáticas, en HTML y css.
   
 ### Mejoras
 Mejoras de **front-end**.
-
+![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/front-end_tienda.JPG)
 # **Manual de Usuario**
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
