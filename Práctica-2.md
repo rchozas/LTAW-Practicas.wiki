@@ -3,6 +3,15 @@
 
 ## _**Documentación Técnica**_
 
+### Servidor Web
+El Servidor Web utiliza nodejs.
+- El Servidor escucha en el puerto 9000.
+
+### Navegador
+  
+### Mejoras
+
+
 
 ## _**Manual de Usuario**_
 ## Autor
