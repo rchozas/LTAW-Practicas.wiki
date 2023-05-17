@@ -1,7 +1,9 @@
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/foto_portada.JPG)
 # TIENDA BÁSICA
-
-# **Documentación Técnica**
+* ## [Documentación Técnica](#DOCUMENTACION)
+    * [Servidor Web](###SERVIDOR)
+    * [Navegador](###NAVEGADOR)
+## **Documentación Técnica**
 ### Servidor Web
 El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre tienda.js.
 - El Servidor escucha en el puerto 9000.
