@@ -1,8 +1,7 @@
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/foto_portada.JPG)
-# TIENDA BÁSICA
-* ## [Documentación Técnica](#DOCUMENTACION)
-    * [Servidor Web](###SERVIDOR)
-    * [Navegador](###NAVEGADOR)
+
+# ~ _TIENDA BÁSICA_ :green_heart: ~
+
 ## **Documentación Técnica**
 ### Servidor Web
 El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre tienda.js.
@@ -51,7 +50,7 @@ Para poder visualizar la tienda debes seguir los siguientes pasos:
         * Apple Watch SE LTE.
         * Apple Watch Ultra LTE.
         * Samsung Galaxy Watch 4 4G.
-    - Siempre puedes volver a la página de inicio pulsando el botón de <--
+    - Siempre puedes volver a la página de inicio pulsando el botón de :arrow_left:
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
 
