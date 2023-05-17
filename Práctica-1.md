@@ -1,4 +1,5 @@
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/foto_portada.JPG)
+# TIENDA BÁSICA
 
 # **Documentación Técnica**
 ### Servidor Web
