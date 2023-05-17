@@ -38,6 +38,12 @@ Para poder visualizar la tienda debes seguir los siguientes pasos:
             ~~~
     Una vez instalado comprobar que funciona correctamente.      
 2. Descargate la carpeta [P1](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
+3. Abrir el terminal y ejecutar **node tienda.js**.
+4. Abrir cualquier navegador web (recomendable Mozilla Firefox o Google Chrome).
+    - Escribir en el navegador:
+    ~~~
+    127.0.0.1:9000/tienda.html
+    ~~~
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
 
