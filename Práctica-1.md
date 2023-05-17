@@ -44,6 +44,11 @@ Para poder visualizar la tienda debes seguir los siguientes pasos:
     ~~~
     127.0.0.1:9000/tienda.html
     ~~~
+    - Puedes comenzar a navegar por la web, donde dispones de tres productos a elegir:
+        * Apple Watch SE LTE.
+        * Apple Watch Ultra LTE.
+        * Samsung Galaxy Watch 4 4G.
+    - Siempre puedes volver a la página de inicio pulsando el botón de la flecha <--
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
 
