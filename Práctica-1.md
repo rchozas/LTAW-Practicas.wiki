@@ -2,7 +2,7 @@
 
 # ~ _TIENDA BÁSICA_ :green_heart: ~
 
-## **Documentación Técnica**
+## _**Documentación Técnica**_
 ### Servidor Web
 El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre tienda.js.
 - El Servidor escucha en el puerto 9000.
@@ -24,7 +24,7 @@ Mejoras de **front-end**.
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/front-end_tienda.JPG)
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/mejoras_.JPG)
 
-# **Manual de Usuario**
+# _**Manual de Usuario**_
 Para poder visualizar la tienda debes seguir los siguientes pasos:
 1. **Instalar** nodejs en tu Sistema Operativo.
     - Puedes descargarlo desde la propia web de [node](https://nodejs.org/).
