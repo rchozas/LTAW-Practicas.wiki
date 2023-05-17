@@ -23,6 +23,21 @@ Mejoras de **front-end**.
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/mejoras_.JPG)
 
 # **Manual de Usuario**
+Para poder visualizar la tienda debes seguir los siguientes pasos:
+1. **Instalar** nodejs en tu Sistema Operativo.
+    - Puedes descargarlo desde la propia web de [node](https://nodejs.org/).
+    - Desde Ubuntu 22.04 lo puedes instalar con los siguientes comandos:
+        - instalar _curl_:
+            ~~~
+            sudo apt install curl
+            ~~~
+        - instalar _nodejs_:
+            ~~~
+            curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+            sudo apt-get install -y nodejs
+            ~~~
+    Una vez instalado comprobar que funciona correctamente.      
+
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
 
