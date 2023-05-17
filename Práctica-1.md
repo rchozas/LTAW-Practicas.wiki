@@ -15,8 +15,10 @@ La tienda estará hecha con páginas estáticas, en HTML y css.
     - Producto 2 con su propio fichero html _producto2.html_ y css de estilo _productos.css_
     - Producto 3 con su propio fichero html _producto3.html_ y css de estilo _productos.css_
 
-  (Desde la página de cada producto hay un acceso a la página principal tienda.html)
+  (Desde la página de cada producto hay un acceso (botón) a la página principal tienda.html)
   
+### Mejoras
+Mejoras de **front-end**.
 
 # **Manual de Usuario**
 # Autor
