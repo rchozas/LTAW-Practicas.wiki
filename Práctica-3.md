@@ -3,7 +3,7 @@
 # ~ _WEBSOCKETS_ :green_heart: ~
 
 ## _**Documentación Técnica**_
-
+La aplicación Web Chat está realizada con node.js al que se conectan los diferentes clientes desde el navegador.
 
   
 ### Mejoras
