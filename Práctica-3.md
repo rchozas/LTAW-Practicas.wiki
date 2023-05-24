@@ -20,8 +20,10 @@ El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre _**server.js**_
     * **/date**: Nos muestra la fecha.
 
 ### Navegador
-El chat .
+Tiene una página principal llamada **chat.html** con su propio archivo de estilo denominado **chat.css** .
   
+### Cliente
+El cliente utiliza nodejs se encuentra bajo el nombre **cliente.js**
 ### Mejoras
 - Front-end
 
