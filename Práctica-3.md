@@ -15,8 +15,8 @@ El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre _**server.js**_
 - El servidor se encarga de que cada mensaje enviado por uno de los usuarios sea visualizado por el resto.
 - El servidor responde a comando especiales:
     * **/help**: Muestra una lista con todos los comandos que soporta.
-    * **/ list**: Muestra el número de usuarios conectados.
-    * **/ hello**: El servidor devuelve el saludo.
+    * **/list**: Muestra el número de usuarios conectados.
+    * **/hello**: El servidor devuelve el saludo.
     * **/date**: Nos muestra la fecha.
 
 ### Navegador
