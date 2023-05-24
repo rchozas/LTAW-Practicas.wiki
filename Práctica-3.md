@@ -42,17 +42,21 @@ Para poder visualizar la aplicación Web de Chat debes seguir los siguientes pas
             sudo apt-get install -y nodejs
             ~~~
     Una vez instalado comprobar que funciona correctamente.      
-2. Descargate la carpeta [P2](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
-3. Abrir el terminal y ejecutar **node server.js**.
-4. Abrir cualquier navegador web (recomendable Mozilla Firefox o Google Chrome).
+2. Es necesario instalar los siguientes paquetes de node (para el correcto funcionamiento):
+    - _**npm i socket.io**_
+    - _**npm i websocket**_
+    - _**npm i express**_
+    - _**npm i colors**_ 
+  
+3. Descargate la carpeta [P2](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
+4. Abrir el terminal y ejecutar **node server.js**.
+5. Abrir cualquier navegador web (recomendable Mozilla Firefox o Google Chrome).
     - Escribir en el navegador:
     ~~~
     127.0.0.1:9000
     ~~~
     - Acceso al Chat/ Permitir acceso
         - _COMIENZA A CHATEAR_ :sunglasses:
-
-
 
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
