@@ -6,7 +6,7 @@
 La aplicación Web Chat está realizada con node.js al que se conectan los diferentes clientes desde el navegador.
 ### Servidor Web
 El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre _**server.js**_.
-- El Servidor escucha en el puerto 9001.
+- El Servidor escucha en el puerto 9000.
 - El servidor importa las siguientes dependencias:
     * _socket.io_
     * _http_
@@ -28,6 +28,31 @@ El cliente utiliza nodejs se encuentra bajo el nombre **cliente.js**
 - Front-end
 
 ## _**Manual de Usuario**_
+Para poder visualizar la aplicación Web de Chat debes seguir los siguientes pasos:
+1. **Instalar** nodejs en tu Sistema Operativo.
+    - Puedes descargarlo desde la propia web de [node](https://nodejs.org/).
+    - Desde Ubuntu 22.04 lo puedes instalar con los siguientes comandos:
+        - instalar _curl_:
+            ~~~
+            sudo apt install curl
+            ~~~
+        - instalar _nodejs_:
+            ~~~
+            curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+            sudo apt-get install -y nodejs
+            ~~~
+    Una vez instalado comprobar que funciona correctamente.      
+2. Descargate la carpeta [P2](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
+3. Abrir el terminal y ejecutar **node server.js**.
+4. Abrir cualquier navegador web (recomendable Mozilla Firefox o Google Chrome).
+    - Escribir en el navegador:
+    ~~~
+    127.0.0.1:9000
+    ~~~
+    - Acceso al Chat/ Permitir acceso
+        - _COMIENZA A CHATEAR_ :sunglasses:
+
+
 
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
