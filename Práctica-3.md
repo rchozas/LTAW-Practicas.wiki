@@ -4,9 +4,26 @@
 
 ## _**Documentación Técnica**_
 La aplicación Web Chat está realizada con node.js al que se conectan los diferentes clientes desde el navegador.
+### Servidor Web
+El Servidor Web utiliza nodejs. Este se encuentra bajo el nombre _**server.js**_.
+- El Servidor escucha en el puerto 9001.
+- El servidor importa las siguientes dependencias:
+    * _socket.io_
+    * _http_
+    * _express_
+    * _colors_
+- El servidor se encarga de que cada mensaje enviado por uno de los usuarios sea visualizado por el resto.
+- El servidor responde a comando especiales:
+    * **/help**: Muestra una lista con todos los comandos que soporta.
+    * **/ list**: Muestra el número de usuarios conectados.
+    * **/ hello**: El servidor devuelve el saludo.
+    * **/date**: Nos muestra la fecha.
 
+### Navegador
+El chat .
   
 ### Mejoras
+- Front-end
 
 ## _**Manual de Usuario**_
 
