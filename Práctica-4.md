@@ -1,6 +1,6 @@
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P4/wiki/portada_p4.jpg)
 
-# ~ _CHAT_ :green_heart: ~
+# ~ _Electron - CHAT_ :green_heart: ~
 
 ## _**Documentación Técnica**_
 
