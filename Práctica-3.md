@@ -48,7 +48,7 @@ Para poder visualizar la aplicación Web de Chat debes seguir los siguientes pas
     - _**npm i express**_
     - _**npm i colors**_ 
   
-3. Descargate la carpeta [P2](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
+3. Descargate la carpeta [P3](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
 4. Abrir el terminal y ejecutar **node server.js**.
 5. Abrir cualquier navegador web (recomendable Mozilla Firefox o Google Chrome).
     - Escribir en el navegador:
