@@ -1,4 +1,37 @@
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P4/wiki/portada_p4.jpg)
+
+# ~ _CHAT_ :green_heart: ~
+
+## _**Documentación Técnica**_
+
+
+
+
+### Mejoras
+- Front-end
+- Más información del sistema
+
+## _**Manual de Usuario**_
+
+1. Descargate la carpeta [P4](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.          
+2. Es necesario instalar los siguientes paquetes de node :
+    - _**npm i socket.io**_
+    - _**npm i websocket**_
+    - _**npm i express**_
+    - _**npm i colors**_ 
+    - _**npm i electron**_ 
+    - _**npm i ip**_ 
+    - _**npm i process**_ 
+  
+
+
+
+
+
+
+
+
+
 # Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
 
