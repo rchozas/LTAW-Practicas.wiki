@@ -16,7 +16,8 @@ El servidor tiene una interfaz gráfica donde muestra:
 - _**Pruebas**_
 - _**Mensajes**_
 
-
+### Proceso Principal
+### Interfaz Gráfica
 
 ### Mejoras
 - Front-end
