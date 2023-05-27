@@ -27,7 +27,9 @@
 
  ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P4/wiki/chat.JPG)
 
-
+5. Abrir el navegador, recomendable Mozilla Firefox.
+    - Introducir 127.0.0.1:9000
+        - Permitir acceso al CHAT --> comienza el chat
 
 
 
