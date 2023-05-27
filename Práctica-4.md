@@ -9,7 +9,7 @@
 
 ### Mejoras
 - Front-end
-- Más información del sistema
+- Más información del sistema: arquitectura, plataforma, directorio.
 
 ## _**Manual de Usuario**_
 
@@ -22,7 +22,7 @@
     - _**npm i electron**_ 
     - _**npm i ip**_ 
     - _**npm i process**_ 
-  
+ 3. Ejecutar en el terminal **npm start**
 
 
 
