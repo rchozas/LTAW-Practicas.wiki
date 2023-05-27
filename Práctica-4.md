@@ -17,6 +17,13 @@ El servidor tiene una interfaz gráfica donde muestra:
 - _**Mensajes**_
 
 ### Proceso Principal
+- El servidor se ejecuta como el _proceso principal_ de Electron con **main.js** (igual que en la P3).
+- El _proceso principal_ lleva la cuenta de los clientes que están conectados.
+    - Información que se entrega al proceso de renderizado para que la muestre por la _interfaz gráfica_.
+- El proceso **main.js** envía los mensajes recibidos por los usuarios al _proceso de renderizado_ para que los muestre por la _interfaz gráfica_.
+- Al pulsar el botón de _Enviar mensaje de prueba_ el proceso de renderizado se lo comunica al proceso principal.
+    - Recibe los mensajes de los usuarios.
+
 ### Interfaz Gráfica
 La interfaz gráfica está formada por una ventana con elementos en html, css y javascript.
 - chat.html
