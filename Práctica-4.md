@@ -18,7 +18,12 @@ El servidor tiene una interfaz gráfica donde muestra:
 
 ### Proceso Principal
 ### Interfaz Gráfica
-
+La interfaz gráfica está formada por una ventana con elementos en html, css y javascript.
+- chat.html
+- index.html
+- chat.css
+- style.css
+- index.js
 ### Mejoras
 - Front-end
 - Más información del sistema: arquitectura, plataforma, directorio.
