@@ -3,7 +3,18 @@
 # ~ _Electron - CHAT_ :green_heart: ~
 
 ## _**Documentación Técnica**_
-
+El servidor tiene una interfaz gráfica donde muestra:
+- _**Información:**_
+    - Versión Node.
+    - Versión Chrome.
+    - Versión Electron.
+    - Arquitectura.
+    - Plataforma.
+    - Directorio
+- _**Usuarios conectados**_
+- _**Dirección IP**_
+- _**Pruebas**_
+- _**Mensajes**_
 
 
 
