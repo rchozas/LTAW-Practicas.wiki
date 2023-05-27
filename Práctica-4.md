@@ -22,7 +22,10 @@
     - _**npm i electron**_ 
     - _**npm i ip**_ 
     - _**npm i process**_ 
- 3. Ejecutar en el terminal **npm start**
+3. Ejecutar en el terminal **npm start**.
+4. Sale la siguiente pantalla.
+
+ ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P4/wiki/chat.JPG)
 
 
 
