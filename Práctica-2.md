@@ -41,17 +41,15 @@ Para poder visualizar la tienda debes seguir los siguientes pasos:
             sudo apt-get install -y nodejs
             ~~~
     Una vez instalado comprobar que funciona correctamente.      
-2. Descargate la carpeta [P1](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
+2. Descargate la carpeta [P2](https://github.com/rchozas/LTAW-Practicas.git) que encontrarás en mi repositorio.
 3. Abrir el terminal y ejecutar **node tienda.js**.
 4. Abrir cualquier navegador web (recomendable Mozilla Firefox o Google Chrome).
     - Escribir en el navegador:
     ~~~
     127.0.0.1:9000/tienda.html
     ~~~
-    - Puedes comenzar a navegar por la web, donde dispones de tres productos a elegir:
-        * Apple Watch SE LTE.
-        * Apple Watch Ultra LTE.
-        * Samsung Galaxy Watch 4 4G.
+    - Puedes comenzar a navegar por la web, donde dispones de tres productos a elegir.
+       
     - Siempre puedes volver a la página de inicio pulsando el botón de :arrow_left:
 ## Autor
 * [Raquel Chozas González](https://github.com/rchozas/LTAW-Practicas)
