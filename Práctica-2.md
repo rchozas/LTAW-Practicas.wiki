@@ -4,8 +4,10 @@
 ## _**Documentación Técnica**_
 
 ### Servidor Web
-El Servidor Web utiliza nodejs.
+El Servidor Web utiliza nodejs. **tienda.js**.
 - El Servidor escucha en el puerto 9000.
+- Utiliza los módulos http y fs.
+- El servidor gestiona archivos html, css e imágenes.
 
 ### Navegador
   
