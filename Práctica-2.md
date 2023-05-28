@@ -18,7 +18,8 @@ La tienda estará hecha con páginas estáticas, en HTML y css.
     - Producto 3 con su propio fichero html _producto3.html_ y css de estilo _productos.css_
 
   (Desde la página de cada producto hay un acceso (botón) a la página principal tienda.html)
-  
+- login.html
+- pedido.html  
 ### Mejoras
 Mejoras de **front-end**.
 ![](https://github.com/rchozas/LTAW-Practicas/blob/main/P1/wiki/front-end_tienda.JPG)
